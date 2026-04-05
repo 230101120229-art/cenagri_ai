@@ -1,38 +1,86 @@
-.App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+.app-shell {
+  position: relative;
   min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(46, 211, 183, 0.16), transparent 28%),
+    radial-gradient(circle at top right, rgba(52, 211, 153, 0.12), transparent 24%),
+    radial-gradient(circle at bottom right, rgba(15, 15, 45, 0.05), transparent 32%),
+    linear-gradient(180deg, #f7f7f8 0%, #f4f5f8 44%, #f1f2f6 100%);
+}
+
+.app-shell__backdrop {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(15, 15, 45, 0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15, 15, 45, 0.02) 1px, transparent 1px);
+  background-size: 28px 28px;
+  mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.28), rgba(0, 0, 0, 0));
+}
+
+.app-main {
+  position: relative;
+  z-index: 1;
+  min-height: calc(100vh - var(--layout-header-height));
+  padding-top: var(--layout-header-height);
+  padding-bottom: 76px;
+}
+
+.app-page-base {
+  min-height: 100%;
+  background:
+    radial-gradient(circle at top left, rgba(46, 211, 183, 0.12), transparent 24%),
+    radial-gradient(circle at top right, rgba(52, 211, 153, 0.08), transparent 30%),
+    linear-gradient(180deg, #f7f7f8 0%, #f4f5f8 46%, #f1f2f6 100%);
+  padding: 10px 8px 40px;
+}
+
+.app-page-base--auth {
+  background: transparent;
+  padding: 0;
+}
+
+.app-main--auth {
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  align-items: stretch;
 }
 
-.App-link {
-  color: #61dafb;
+.app-shell-auth {
+  background:
+    radial-gradient(circle at top left, rgba(46, 211, 183, 0.2), transparent 30%),
+    radial-gradient(circle at bottom right, rgba(52, 211, 153, 0.18), transparent 34%),
+    linear-gradient(180deg, #f7f7f8 0%, #f1f2f6 100%);
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
+@media (max-width: 768px) {
+  .app-main {
+    min-height: calc(100vh - var(--layout-header-height));
   }
 }
+
+@media (min-width: 640px) {
+  .app-page-base {
+    padding: 14px 14px 26px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .app-page-base {
+    padding: 18px 20px 34px;
+  }
+}
+
+@media (min-width: 1536px) {
+  .app-page-base {
+    padding: 22px 28px 42px;
+  }
+}
+
+@media (min-width: 640px) {
+  .app-main {
+    padding-left: 0;
+    padding-bottom: 0;
+  }
+}
+

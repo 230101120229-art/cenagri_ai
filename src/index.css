@@ -1,13 +1,160 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --brand-primary: #0f0f2d;
+  --brand-accent: #2ed3b7;
+  --brand-button-primary: #34d399;
+  --bg-page: #f7f7f8;
+  --bg-surface: #ffffff;
+  --text-primary: #0f0f2d;
+  --text-secondary: #6b7280;
+  --space-section: 24px;
+  --space-card-gap: 16px;
+  --space-sidebar: 12px;
+  --radius-card: 12px;
+  --font-heading: 20px;
+  --font-body: 16px;
+  --font-small: 14px;
+  --app-surface: rgba(255, 255, 255, 0.92);
+  --app-surface-strong: rgba(255, 255, 255, 0.98);
+  --app-border: rgba(15, 15, 45, 0.12);
+  --app-text: #0f0f2d;
+  --app-text-soft: #6b7280;
+  --app-shadow: 0 18px 44px rgba(15, 15, 45, 0.09);
+}
+
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
+  min-width: 320px;
+  color: var(--text-primary);
+  font-family: 'Plus Jakarta Sans', 'Manrope', 'Poppins', 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  background: var(--bg-page);
+}
+
+h1,
+h2,
+h3,
+.brand-heading {
+  font-family: 'Sora', 'Plus Jakarta Sans', 'Poppins', sans-serif;
+  letter-spacing: 0.01em;
 }
 
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+a,
+button,
+input,
+select,
+textarea {
+  transition: color 0.18s ease, background-color 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease, transform 0.18s ease;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(46, 211, 183, 0.3);
+}
+
+.glass-panel {
+  background: var(--app-surface);
+  border: 1px solid var(--app-border);
+  box-shadow: var(--app-shadow);
+  backdrop-filter: blur(14px);
+}
+
+/* Global color remap: align commonly used utility classes to the project palette. */
+.text-slate-900,
+.text-slate-800,
+.text-gray-900,
+.text-gray-800 {
+  color: var(--text-primary) !important;
+}
+
+.text-slate-700,
+.text-slate-600,
+.text-slate-500,
+.text-gray-700,
+.text-gray-600,
+.text-gray-500 {
+  color: var(--text-secondary) !important;
+}
+
+.bg-slate-900,
+.bg-slate-800 {
+  background-color: var(--brand-primary) !important;
+}
+
+.border-slate-200,
+.border-gray-200,
+.border-slate-300,
+.border-gray-300 {
+  border-color: rgba(15, 15, 45, 0.12) !important;
+}
+
+.bg-slate-100,
+.bg-gray-100,
+.bg-gray-50 {
+  background-color: #f7f7f8 !important;
+}
+
+.bg-teal-700,
+.bg-teal-600,
+.bg-emerald-600,
+.bg-emerald-700,
+.bg-cyan-600 {
+  background-color: var(--brand-accent) !important;
+}
+
+.hover\:bg-teal-800:hover,
+.hover\:bg-teal-700:hover,
+.hover\:bg-emerald-700:hover,
+.hover\:bg-cyan-700:hover {
+  background-color: var(--brand-button-primary) !important;
+}
+
+.text-teal-700,
+.text-teal-800,
+.text-emerald-700,
+.text-cyan-700 {
+  color: var(--brand-accent) !important;
+}
+
+.from-slate-900 {
+  --tw-gradient-from: #0f0f2d var(--tw-gradient-from-position) !important;
+  --tw-gradient-to: rgb(15 15 45 / 0) var(--tw-gradient-to-position) !important;
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to) !important;
+}
+
+.via-teal-900,
+.via-teal-800,
+.to-emerald-900,
+.to-teal-800,
+.to-cyan-800 {
+  --tw-gradient-stops: var(--tw-gradient-from), #2ed3b7 var(--tw-gradient-via-position), var(--tw-gradient-to) !important;
+}
+
+.to-emerald-700,
+.to-teal-700 {
+  --tw-gradient-to: #34d399 var(--tw-gradient-to-position) !important;
 }

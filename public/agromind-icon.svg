@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="CenAgri AI Icon">
+  <defs>
+    <linearGradient id="brainGradient" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2E7D32" />
+      <stop offset="0.6" stop-color="#66BB6A" />
+      <stop offset="1" stop-color="#1A237E" />
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#F4FFF6" />
+
+  <path
+    d="M22 12C15 12 10 17 10 23C10 26.5 11.5 29.5 14 31.5C13.2 33 12.8 34.8 12.8 36.6C12.8 42.4 17.6 47.2 23.4 47.2H40.6C46.4 47.2 51.2 42.4 51.2 36.6C51.2 34.8 50.8 33 50 31.5C52.5 29.5 54 26.5 54 23C54 17 49 12 42 12C39 12 36.2 13 34 14.8C31.8 13 29 12 26 12H22Z"
+    fill="url(#brainGradient)"
+    fill-opacity="0.16"
+    stroke="url(#brainGradient)"
+    stroke-width="2"
+  />
+
+  <path d="M32 22V40" stroke="#2E7D32" stroke-width="2" stroke-linecap="round" />
+  <path d="M32 31C29 31 26.4 28.4 26.4 25.4C29.4 25.4 32 28 32 31Z" fill="#66BB6A" />
+  <path d="M32 31C35 31 37.6 28.4 37.6 25.4C34.6 25.4 32 28 32 31Z" fill="#2E7D32" />
+
+  <path d="M20 22H14" stroke="#1A237E" stroke-width="2" stroke-linecap="round" />
+  <circle cx="12" cy="22" r="1.8" fill="#1A237E" />
+  <path d="M44 22H50" stroke="#1A237E" stroke-width="2" stroke-linecap="round" />
+  <circle cx="52" cy="22" r="1.8" fill="#1A237E" />
+
+  <path d="M21 37H16" stroke="#1A237E" stroke-width="2" stroke-linecap="round" />
+  <circle cx="14" cy="37" r="1.8" fill="#1A237E" />
+  <path d="M43 37H48" stroke="#1A237E" stroke-width="2" stroke-linecap="round" />
+  <circle cx="50" cy="37" r="1.8" fill="#1A237E" />
+
+  <path d="M32 47.2V53" stroke="#2E7D32" stroke-width="2" stroke-linecap="round" />
+  <path d="M27 53H37" stroke="#2E7D32" stroke-width="2" stroke-linecap="round" />
+  <circle cx="32" cy="53" r="2" fill="#FFC107" />
+</svg>
